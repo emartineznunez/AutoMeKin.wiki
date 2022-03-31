@@ -213,4 +213,4 @@ And follow the instructions given above (tarball).
 Download tutorial2020: https://rxnkin.usc.es/images/5/58/Tutorial2020.pdf<br />
 
 
-Return to [[AutoMeKin]]
+Return to [[Home]]
