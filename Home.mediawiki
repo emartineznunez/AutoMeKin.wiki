@@ -1,5 +1,5 @@
 == Introduction ==
-[[https://github.com/emartineznunez/AutoMeKin/blob/main/Automekin.png|center]]
+[[https://github.com/emartineznunez/AutoMeKin/blob/main/logo.png|center]]
 AutoMeKin (formerly ''tsscds'') has been designed to discover reaction mechanisms in an automated fashion. Transition states are located using MD simulations and Graph Theory algorithms. Monte Carlo simulations afford kinetic results. The only input is a starting structure in XYZ format. The method is described in these two publications: [http://onlinelibrary.wiley.com/doi/10.1002/jcc.23790/abstract 1]
 [http://pubs.rsc.org/en/content/articlelanding/2015/cp/c5cp02175h#!divAbstract 2]. At present [http://openmopac.net/ MOPAC2016], [https://www.entos.ai/qcore/documentation/ Entos Qcore] and Gaussian (G09/G16) are interfaced with AutoMeKin. The program has been tested on the following Linux distros: CentOS 7, Red Hat Enterprise Linux and Ubuntu 20.04 LTS.
 
