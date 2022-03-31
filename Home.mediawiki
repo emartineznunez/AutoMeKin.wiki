@@ -7,7 +7,7 @@ AutoMeKin (formerly ''tsscds'') has been designed to discover reaction mechanism
 To give you a flavor of the capabilities of the program you can try our [http://rxnkin.usc.es/amk/ web interface]
 
 
-[[File:https://github.com/emartineznunez/AutoMeKin/blob/main/Web.png|center]]
+[[https://github.com/emartineznunez/AutoMeKin/blob/main/Web.png|center]]
 
 </div>
 
