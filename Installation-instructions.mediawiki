@@ -161,7 +161,7 @@ These packages might also be useful to analyze the results:
 
 Once the above packages are installed:
 
-go to the amk-SOURCE-2021 folder.
+go to the amk-SOURCE-2021 (or AutoMeKin) folder.
 
 <code>cd amk-SOURCE-2021</code>
 
