@@ -167,6 +167,8 @@ go to the amk-SOURCE-2021 (or AutoMeKin) folder.
 
 Now type:
 
+<code>autoreconf --i</code>
+
 <code>./configure</code>
 
 This will install amk in <code>$HOME/amk-2021</code> by default. If you want to install it in a different directory, type:
