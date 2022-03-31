@@ -206,7 +206,7 @@ which will run FA and FAthermo tests only. These are the tests available in this
 <code>FA_programopt</code>, <code>vdW</code>, <code>FA_ck</code>, <code>FA_qcore</code>, <code>FA_bxde_qcore</code> and <code>ttors</code>
 
 ==Older versions==
-Download the [[Media:Amk-SOURCE-2020.tar.gz| tarball ]] for the 2020 version (revision 993)<br />
+Download the tarball for the 2020 version (revision 993): https://rxnkin.usc.es/images/2/2f/Amk-SOURCE-2020.tar.gz<br />
 
 And follow the instructions given above (tarball).
 
