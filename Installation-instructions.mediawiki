@@ -1,0 +1,216 @@
+==Electronic structure packages==
+The program employs two levels of electronic structure: semiempirical (or Low-Level LL) and ab initio/DFT (or High-Level HL). The LL calculations can be carried out with MOPAC or Entos Qcore, and the HL calculations with Gaussian (G09/G16).
+
+While MOPAC comes with AutoMeKin, if you want to employ xtb method, [https://www.entos.ai/qcore/documentation/ Entos Qcore] must be installed. Additionally, for the HL calculations you may want to use G09/G16, or [https://www.entos.ai/qcore/documentation/ Entos Qcore].
+
+To install [https://software.entos.ai/qcore/tutorial/ Entos Qcore], we recommend following these steps:
+
+1. [https://conda.io/projects/conda/en/latest/user-guide/install/linux.html Install miniconda3]
+
+2. Add the following line to $HOME/.condarc (create the file if not present): 
+
+<code>auto_activate_base: false</code>
+
+which avoids activation of base environment.
+
+3. Install qcore version 0.8.14 in a conda environment (qcore-0.8.14-env):
+
+<code>conda create -n qcore-0.8.14-env -c entos -c conda-forge qcore==0.8.14 'tbb<2021'</code>
+
+4. Activate the newly created environment:
+
+<code>conda activate qcore-0.8.14-env</code>
+
+5. After installation, each user will be asked to read the Software License Agreement to generate a unique token:
+
+<code>qcore --academic-license</code>
+
+==Auto installer==
+This is the easiest way to use AutoMeKin. The auto installer script installs singularity in your computer and downloads the last release container image from sylabs (https://cloud.sylabs.io/library/emartineznunez/default/automekin) as <code>$HOME/automekin_<tag>.sif</code>. Note that this is done only the first time you use it unless a new image is available. Then, the script will detect singularity and the image (that must be located in your <code>$HOME</code>) and will only start an instance of the container.
+
+1) Download AutoMeKin's auto installer script [[Media:Automekin.sh| Automekin.sh ]] ('''Last update January 21, 2022'''; md5sum: 74d4172c2831fd6c4c06246d0eed11f4) from your terminal:
+
+<code>curl -O https://rxnkin.usc.es/images/2/2b/Automekin.sh</code>
+
+2) Make the script executable:
+
+<code>chmod +x Automekin.sh</code>
+
+3) Run the script:
+
+<code>./Automekin.sh</code>
+
+Note that depending on your Linux configuration, before running the autoinstaller you might need to change some parameters which will require admin or root privilege. If that is the case and once you changed the parameters with your admin or root accounts, no further admin or root privilege will be needed. Return to your user account and run the auto installer again.
+
+4) Once the above steps are completed, singularity will be installed under <code>${TMPDIR-/tmp}/amk_installer-${USER}/software</code> in bash shell script syntax and an instance of the container will be started using a sandbox image deployed under <code>/tmp/selfextract.XXXXXX</code> folder (where <code>XXXXXX</code> is a randomly generated character sequence). The container comes with all AutoMeKin's tools installed in <code>$AMK</code> plus vim, gnuplot and molden which can be run from the container. A bash shell session under <code>$HOME</code> will start under the deployed instance. Note that you can open new sessions and access AutoMeKin's output files from your Linux environment and use your own tools as well.
+
+5) To exit the container just type:
+
+<code>exit</code>
+
+6) Once your calculations are done, remember to stop the instance:
+
+<code>./Automekin.sh stop</code>
+
+'''Important notes:'''
+
+<ol start="1">
+<li>'''curl must be installed'''</li>
+<li>'''Make sure your auto installer is up to date (see above)'''</li>
+<li>'''The autoinstaller also works on Ubuntu 20.04 LTS on Windows 10. To install Ubuntu 20.04 LTS on Windows 10, follow these instructions: https://docs.microsoft.com/en-us/windows/wsl/install-win10'''</li>
+<li>'''AutoMeKin's third-party packages in the container are updated (see below the minimum required version numbers). Local installations of different versions of these Python packages might interfere in the execution of AutoMeKin'''</li>
+</ol>
+
+==Singularity container==
+
+If singularity is already installed in your computer, you can obtain the container from sylabs. First check what the latest image (Tag) is by typing:
+
+<code>singularity search automekin</code><br />
+
+and replace <code><Tag></code> below by that number. Then, from your $HOME type:<br />
+
+<code>singularity pull library://emartineznunez/default/automekin:<Tag></code><br />
+
+You can start an instance of the container and run it using:
+
+<code>singularity instance start automekin_<Tag>.sif automekin</code><br/>
+<code>singularity run instance://automekin</code>
+
+which will allow you to run low-level scripts. You can stop the instance using:
+
+<code>singularity instance stop automekin</code>
+
+Note, however, that if you want to use <code>g09</code> you must bind it to the container. To help you do so, we created this script [[Media:Singularityg09.sh| Singularityg09.sh ]], which should be run with the complete path to the sif file as argument as in the example:
+
+<code>Singularityg09.sh $HOME/automekin_<Tag>.sif</code>
+
+Note that <code>Singularityg09.sh</code> will start a new instance of the container every time it is executed. To list the instances use:
+
+<code>singularity instance list</code>
+
+And stop them as indicated above.
+
+==Tarball==
+
+If you do not want to use singularity, you can install the code following the steps indicated in this section.<br />
+
+Download the [[Media:amk-SOURCE-2021.tar.gz| tarball ]] from your terminal
+
+<code>curl -O https://rxnkin.usc.es/images/1/1a/amk-SOURCE-2021.tar.gz</code>
+
+Untar and unzip the file:
+
+<code>tar xvfz Amk-SOURCE-2021.tar.gz</code>
+
+
+'''Installing dependencies'''<br />
+
+Before installing amk for the first time, be aware that the following packages are needed:
+
+- [https://www.gnu.org/software/bash/ GNU Bash]
+
+- [https://www.gnu.org/software/bc/ GNU bc]
+
+- [https://github.com/cea-hpc/modules environment-modules]
+
+- [https://www.gnu.org/software/gawk/ GNU Awk (gawk)]
+
+- [https://gcc.gnu.org/ GNU C Compiler (gcc)]
+
+- [http://www.gnuplot.info/ Gnuplot]
+
+- [https://gcc.gnu.org/wiki/GFortran GNU Fortran Compiler (gfortran)]
+
+- [https://www.gnu.org/software/bash/manual/html_node/GNU-Parallel.html GNU Parallel]
+
+- [https://www.sqlite.org/index.html SQLite (version >= 3)]
+
+- [https://wiki.gnome.org/Projects/Zenity Zenity]
+
+You can install the missing ones manually, or you can use the scripts located in amk-SOURCE-2021 and called ''install-required-packages-distro.sh'' (where distro=ubuntu-16.4lts, centos7 or sl7), which will do the work for you.The ubuntu-16.4lts script installs all dependencies, but for the RHEL derivatives (centos7 and sl7) you have to install parallel separately, and you have two choices:
+
+a) ''install-gnu-parallel-from-source.sh''. This script installs parallel latest version from source thanks to Ole Tange (the author). Also it can fallback to a user private installation into $HOME/bin if you have not administrator permisions to install it globally.
+
+b) ''install-gnu-parallel-from-epel.sh''. Enables the EPEL repository and installs parallel from it.
+
+The program employs python3 and the following python3 libraries are needed (which can be easily installed with pip):
+
+- [https://wiki.fysik.dtu.dk/ase/ ASE (version >= 3.21.1)]
+
+- [https://matplotlib.org/ Matplotlib (version >= 3.3.4)]
+
+- [https://networkx.github.io/ NetworkX (version >= 2.5)]
+
+- [https://www.numpy.org/ NumPy (version >= 1.19.5)]
+
+- [https://www.scipy.org/ SciPy (version >= 1.5.4)]
+
+These packages might also be useful to analyze the results:
+
+- [http://cheminf.cmbi.ru.nl/molden/ molden]
+
+- [https://github.com/sqlitebrowser/sqlitebrowser sqlitebrowser]
+
+
+'''Installation'''
+
+Once the above packages are installed:
+
+go to the amk-SOURCE-2021 folder.
+
+<code>cd amk-SOURCE-2021</code>
+
+Now type:
+
+<code>./configure</code>
+
+This will install amk in <code>$HOME/amk-2021</code> by default. If you want to install it in a different directory, type:
+
+<code>./configure --prefix=path_to_program</code>
+
+Finally, complete the installation:
+
+<code>make</code><br />
+<code>make install</code><br />
+<code>make clean</code><br />
+
+The last command (<code>make clean</code>) is only necessary if you want to remove from the src directory the object files and executables created in the compilation process.
+
+For convenience, and once “Environment Modules” has been installed, you should add the following line to your <code>.bashrc</code> file:
+
+<code>module use path_to_program/modules</code>
+
+where <code>path_to_program</code> is the path where you installed amk (e.g., <code>$HOME/amk-2021</code>).
+
+==Running the tests==
+
+To run the tests follow these steps:
+
+1) Load the module (unless you use singularity):
+
+<code>module load amk/2021</code>
+
+2) Run the following script to run all tests:
+
+<code>run_test.sh</code>
+
+'''Note that each test takes from a few seconds to several minutes.'''
+The results of each test will be gathered in a different directory. 
+
+If you want to run a subset of tests use the following:
+
+<code>run_test.sh --tests=FA, FAthermo</code>
+
+which will run FA and FAthermo tests only. These are the tests available in this version: <code>assoc</code>, <code>assoc_qcore</code>
+<code>rdiels_bias</code>, <code>diels_bias</code>, <code>FA_biasH2</code>, <code>FA_biasH2O</code>, <code>FA_bxde</code>, <code>FA_singletraj</code>, <code>FA</code>, <code>FAthermo</code>,
+<code>FA_programopt</code>, <code>vdW</code>, <code>FA_ck</code>, <code>FA_qcore</code>, <code>FA_bxde_qcore</code> and <code>ttors</code>
+
+==Older versions==
+Download the [[Media:Amk-SOURCE-2020.tar.gz| tarball ]] for the 2020 version (revision 993)<br />
+
+And follow the instructions given above (tarball).
+
+Download [[Media:Tutorial2020.pdf| tutorial2020 ]]<br />
+
+
+Return to [[AutoMeKin]]
