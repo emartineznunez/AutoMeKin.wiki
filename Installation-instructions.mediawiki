@@ -32,7 +32,7 @@ This is the easiest way to use AutoMeKin. The auto installer script installs sin
 
 <code>curl -O https://rxnkin.usc.es/images/2/2b/Automekin.sh</code>
 
-or from GitHub: https://github.com/emartineznunez/AutoMeKin/blob/main/Singularity/Automekin.sh
+or from GitHub: https://github.com/emartineznunez/Singularity_amk/blob/main/Automekin.sh
 
 2) Make the script executable:
 
