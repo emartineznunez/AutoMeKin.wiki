@@ -94,7 +94,7 @@ And stop them as indicated above.
 
 If you do not want to use singularity, you can install the code following the steps indicated in this section.<br />
 
-Download the [[Media:amk-SOURCE-2021.tar.gz| tarball ]] from your terminal
+Download the tarball from your terminal
 
 <code>curl -O https://rxnkin.usc.es/images/1/1a/amk-SOURCE-2021.tar.gz</code>
 
