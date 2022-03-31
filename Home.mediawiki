@@ -68,7 +68,7 @@ To run the high-level calculations use:
 
 <code>nohup hlcalcs.sh molecule.dat runningtasks >hlcalcs.log 2>&1 &</code>
 
-For more details, follow the instructions given in the [[Media:Tutorial2020.pdf| tutorial ]]
+For more details, follow the instructions given in the tutorial: https://github.com/emartineznunez/AutoMeKin/blob/main/docs/tutorial.pdf
 
 ==Reference==
 If you use '''AutoMeKin''', please cite the following publications:
