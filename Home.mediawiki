@@ -46,7 +46,7 @@ To install the code follow the [[Installation instructions]]
 
 ==Tutorial==
 
-Download [[Media:tutorial2021.pdf| tutorial ]]<br />
+Download [[https://github.com/emartineznunez/AutoMeKin/blob/main/docs/tutorial.pdf| tutorial ]]<br />
 
 ==Program execution==
 Unless you donwloaded the singularity container (in that case skip this step), to start using any of the scripts of the program, load the amk/2021 module:
