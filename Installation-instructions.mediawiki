@@ -104,6 +104,9 @@ Untar and unzip the file:
 
 <code>tar xvfz Amk-SOURCE-2021.tar.gz</code>
 
+Or clone the repository: 
+
+<code>git clone </code>
 
 '''Installing dependencies'''<br />
 
