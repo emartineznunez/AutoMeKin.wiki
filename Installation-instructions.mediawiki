@@ -210,7 +210,7 @@ Download the tarball for the 2020 version (revision 993): https://rxnkin.usc.es/
 
 And follow the instructions given above (tarball).
 
-Download [[Media:Tutorial2020.pdf| tutorial2020 ]]<br />
+Download tutorial2020: https://rxnkin.usc.es/images/5/58/Tutorial2020.pdf<br />
 
 
 Return to [[AutoMeKin]]
