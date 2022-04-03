@@ -30,7 +30,7 @@ This is the easiest way to use AutoMeKin. The auto installer script installs sin
 
 1) Download AutoMeKin's auto installer script Automekin.sh ('''Last update April 1, 2022''') from your terminal:
 
-<code>curl -LJO [https://github.com/emartineznunez/Singularity_amk/raw/main/installer/Automekin.sh]</code>
+<code>curl -LJO</code> [https://github.com/emartineznunez/Singularity_amk/raw/main/installer/Automekin.sh]
 
 2) Make the script executable:
 
