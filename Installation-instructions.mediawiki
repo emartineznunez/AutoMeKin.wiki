@@ -80,7 +80,7 @@ which will allow you to run low-level scripts. You can stop the instance using:
 
 <code>singularity instance stop automekin</code>
 
-Note, however, that if you want to use <code>g09</code> you must bind it to the container. To help you do so, we created this script https://github.com/emartineznunez/Singularity_amk/blob/main/Singularityg09.sh, which should be run with the complete path to the sif file as argument as in the example:
+Note, however, that if you want to use <code>g09</code> you must bind it to the container. To help you do so, we created the script Singularityg09.sh (download it with: <code>curl -LJO https://github.com/emartineznunez/Singularity_amk/raw/main/Singularityg09.sh</code>). The script should be run with the complete path to the sif file as argument as in the example:
 
 <code>Singularityg09.sh $HOME/automekin_<Tag>.sif</code>
 
