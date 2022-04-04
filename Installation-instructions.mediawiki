@@ -90,7 +90,7 @@ The script should be run with the complete path to the sif file as argument as i
 
 <code>SingularitygXX.sh $HOME/automekin_<Tag>.sif</code>
 
-Note that <code>Singularityg09.sh</code> will start a new instance of the container every time it is executed. To list the instances use:
+Note that <code>SingularitygXX.sh</code> will start a new instance of the container every time it is executed. To list the instances use:
 
 <code>singularity instance list</code>
 
