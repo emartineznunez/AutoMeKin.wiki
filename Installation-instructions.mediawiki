@@ -99,7 +99,8 @@ And stop them as indicated above.
 You can build (system-wide) from source using this script (on a CentOS):
 
 <code>curl -LJO https://raw.githubusercontent.com/emartineznunez/AutoMeKin/main/Build_Centos.sh</code>
-Which involves the installation of the following dependencies (before the installation of AutoMeKin):
+
+which involves the installation of the following dependencies (before the installation of AutoMeKin):
 
 '''Installing dependencies'''<br />
 
@@ -154,7 +155,7 @@ These packages might also be useful to analyze the results:
 
 '''Installation'''
 
-You can also install AutoMeKin following the steps indicated in this section.<br />
+Once the above packages are installed, you can now install AutoMeKin following these steps:<br />
 
 Download the tarball from your terminal
 
