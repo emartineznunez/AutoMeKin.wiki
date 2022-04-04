@@ -99,20 +99,7 @@ And stop them as indicated above.
 You can build (system-wide) from source using this script (on a CentOS):
 
 <code>curl -LJO https://raw.githubusercontent.com/emartineznunez/AutoMeKin/main/Build_Centos.sh</code>
-
-You can also install AutoMeKin following the steps indicated in this section.<br />
-
-Download the tarball from your terminal
-
-<code>curl -O https://rxnkin.usc.es/images/1/1a/amk-SOURCE-2021.tar.gz</code>
-
-Untar and unzip the file:
-
-<code>tar xvfz Amk-SOURCE-2021.tar.gz</code>
-
-Or clone the repository: 
-
-<code>git clone https://github.com/emartineznunez/AutoMeKin.git</code>
+Which involves the installation of the following dependencies (before the installation of AutoMeKin):
 
 '''Installing dependencies'''<br />
 
@@ -167,7 +154,19 @@ These packages might also be useful to analyze the results:
 
 '''Installation'''
 
-Once the above packages are installed:
+You can also install AutoMeKin following the steps indicated in this section.<br />
+
+Download the tarball from your terminal
+
+<code>curl -O https://rxnkin.usc.es/images/1/1a/amk-SOURCE-2021.tar.gz</code>
+
+Untar and unzip the file:
+
+<code>tar xvfz Amk-SOURCE-2021.tar.gz</code>
+
+Or clone the repository: 
+
+<code>git clone https://github.com/emartineznunez/AutoMeKin.git</code>
 
 go to the amk-SOURCE-2021 (or AutoMeKin) folder.
 
