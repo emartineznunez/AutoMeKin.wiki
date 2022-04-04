@@ -163,7 +163,7 @@ Clone the repository:
 
 go to AutoMeKin folder.
 
-<code>cd amk-SOURCE-2021</code>
+<code>cd AutoMeKin</code>
 
 Now type:
 
