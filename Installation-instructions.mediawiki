@@ -96,6 +96,10 @@ And stop them as indicated above.
 
 ==Build from source==
 
+You can build (system-wide) from source using this script (on a CentOS):
+
+<code>curl -LJO https://raw.githubusercontent.com/emartineznunez/AutoMeKin/main/Build_Centos.sh</code>
+
 You can also install AutoMeKin following the steps indicated in this section.<br />
 
 Download the tarball from your terminal
