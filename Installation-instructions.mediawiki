@@ -157,19 +157,11 @@ These packages might also be useful to analyze the results:
 
 Once the above packages are installed, you can now install AutoMeKin following these steps:<br />
 
-Download the tarball from your terminal
-
-<code>curl -O https://rxnkin.usc.es/images/1/1a/amk-SOURCE-2021.tar.gz</code>
-
-Untar and unzip the file:
-
-<code>tar xvfz Amk-SOURCE-2021.tar.gz</code>
-
-Or clone the repository: 
+Clone the repository: 
 
 <code>git clone https://github.com/emartineznunez/AutoMeKin.git</code>
 
-go to the amk-SOURCE-2021 (or AutoMeKin) folder.
+go to AutoMeKin folder.
 
 <code>cd amk-SOURCE-2021</code>
 
