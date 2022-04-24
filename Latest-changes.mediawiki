@@ -1,6 +1,9 @@
 {| class="wikitable"
-!colspan="6"|Latest revision: 1132
+!colspan="6"|Latest revision: 1133
 
+|-
+|04/13/2022
+|Removed STOP in diag.f.  
 |-
 |03/17/2022
 |Bugfix in final.sh.  
