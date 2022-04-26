@@ -1,6 +1,9 @@
 {| class="wikitable"
-!colspan="6"|Latest revision: 1133
+!colspan="6"|Latest revision: 1134
 
+|-
+|04/26/2022
+|Bugfix in utils and improved performace hl calcs 
 |-
 |04/13/2022
 |Removed STOP in diag.f.  
