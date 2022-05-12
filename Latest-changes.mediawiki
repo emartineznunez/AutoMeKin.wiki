@@ -1,6 +1,9 @@
 {| class="wikitable"
-!colspan="6"|Latest revision: 1134
+!colspan="6"|Latest revision: 1135
 
+|-
+|05/12/2022
+|Fixed some issues with qcore calcs 
 |-
 |04/26/2022
 |Bugfix in utils and improved performace hl calcs 
