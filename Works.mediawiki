@@ -1,5 +1,6 @@
 The following works employ our code or its algorithms:
 
+# [https://onlinelibrary.wiley.com/doi/full/10.1002/jcc.26891 <span style="font-size:100%"> Zhang et al. J. Comput. Chem. 2022]
 # [https://pubs.acs.org/doi/10.1021/acsphyschemau.1c00051 <span style="font-size:100%"> Garay-Ruiz et al. ACS Phys. Chem. Au 2022]
 # [https://aip.scitation.org/doi/full/10.1063/5.0062517 <span style="font-size:100%"> Shannon et al. J. Chem. Phys. 2021, 155, 154106]
 # [https://pubs.acs.org/doi/full/10.1021/acs.jctc.1c00335 <span style="font-size:100%"> Shannon et al. J. Chem. Theor. Comput. 2021, 17, 4901]
