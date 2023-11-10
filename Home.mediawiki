@@ -49,6 +49,9 @@ To install the code follow the [[Installation instructions]]
 
 https://github.com/emartineznunez/AutoMeKin/blob/main/docs/tutorial.pdf<br />
 
+The tutorial can be more easily followed executing the example:
+
+
 ==Program execution==
 Unless you donwloaded the singularity container (in that case skip this step), to start using any of the scripts of the program, load the amk/2021 module:
 
