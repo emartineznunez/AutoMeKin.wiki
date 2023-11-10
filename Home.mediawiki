@@ -47,7 +47,7 @@ To install the code follow the [[Installation instructions]]
 ==Tutorial==
 
 
-https://github.com/emartineznunez/AutoMeKin/blob/main/docs/tutorial.pdf<br />
+Download [https://github.com/emartineznunez/AutoMeKin/blob/main/docs/tutorial.pdf tutorial]
 
 The tutorial can be more easily followed executing the example:
 
