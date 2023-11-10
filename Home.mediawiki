@@ -93,7 +93,11 @@ Consult the [[Latest changes]]
 
 ==Web interface and Google Colab==
 AutoMeKin can be used through our [http://rxnkin.usc.es/amk/ web interface].
-The tutorial example (formic acid) can be easily tested on Google Colab using this link:https://colab.research.google.com/github/emartineznunez/AutoMeKin/blob/master/AutoMeKin.ipynb
+
+The tutorial example (formic acid) can be easily tested on Google Colab using this 
+link:
+
+https://colab.research.google.com/github/emartineznunez/AutoMeKin/blob/master/AutoMeKin.ipynb
 
 ==News==
 AutoMeKin is now interfaced with Gaussian 16 (from rev. 1131)
