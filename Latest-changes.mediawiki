@@ -1,6 +1,9 @@
 {| class="wikitable"
-!colspan="6"|Latest revision: 1135
+!colspan="6"|Latest revision: 1136
 
+|-
+|11/07/2023
+|Fixed some issues with the HL calcs of fragments 
 |-
 |05/12/2022
 |Fixed some issues with qcore calcs 
