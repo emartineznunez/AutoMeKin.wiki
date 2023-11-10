@@ -1,5 +1,15 @@
 The following works employ our code or its algorithms:
 
+# [https://link.springer.com/article/10.1007/s00214-023-03062-0 <span style="font-size:100%"> Vazquez et al. Theor. Chem. Acc. 2023, 142, 124]
+# [https://pubs.acs.org/doi/10.1021/acsearthspacechem.3c00107# <span style="font-size:100%"> Ramal-Olmedo et al. ACS Earth Space Chem. 2023, 7, 1694]
+# [https://pubs.rsc.org/en/content/articlelanding/2023/cp/d3cp02571c <span style="font-size:100%"> Ballota et al. Phys. Chem. Chem. Phys. 2023, 25, 22840]
+# [https://pubs.rsc.org/en/content/articlelanding/2023/cp/d3cp02379f <span style="font-size:100%"> Guerrero-Mendez et al. Phys. Chem. Chem. Phys. 2023, 25, 20988]
+# [https://www.sciencedirect.com/science/article/pii/S0008622323004542 <span style="font-size:100%"> Laranjeira et al. Carbon 2023, 213, 118209]
+# [https://pubs.acs.org/doi/10.1021/acsearthspacechem.3c00110 <span style="font-size:100%"> Ballota et al. ACS Earth Space Chem. 2023, 7, 1767]
+# [https://pubs.acs.org/doi/10.1021/acsearthspacechem.3c00060 <span style="font-size:100%"> Ballota et al. ACS Earth Space Chem. 2023, 7, 1172]
+# [https://www.aanda.org/articles/aa/full_html/2023/04/aa45811-22/aa45811-22.html <span style="font-size:100%"> Ramal-Olmedo et al. A&A 2023, 672, A49]
+# [https://pubs.acs.org/doi/10.1021/acs.jpca.2c08340 <span style="font-size:100%"> Garcia-Andrade et al. J. Phys. Chem. A 2023, 127, 2274]
+# [https://pubs.acs.org/doi/10.1021/acs.jpca.2c08748 <span style="font-size:100%"> Zhang et al. J. Phys. Chem. A 2023, 127, 1609]
 # [https://www.sciencedirect.com/science/article/abs/pii/S0010218022002218?via%3Dihub <span style="font-size:100%"> Grajales-Gonzalez et al. Combust. Flame 2022, 242, 112206]
 # [https://onlinelibrary.wiley.com/doi/full/10.1002/jcc.26891 <span style="font-size:100%"> Zhang et al. J. Comput. Chem. 2022]
 # [https://pubs.acs.org/doi/10.1021/acsphyschemau.1c00051 <span style="font-size:100%"> Garay-Ruiz et al. ACS Phys. Chem. Au 2022, 2, 225]
