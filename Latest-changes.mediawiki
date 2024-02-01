@@ -1,6 +1,9 @@
 {| class="wikitable"
-!colspan="6"|Latest revision: 1136
+!colspan="6"|Latest revision: 1137
 
+|-
+|01/15/2024
+|Fixed some bugs with llcalcs.sh and improved ChemKnow algorithm (new keyword CK_minima) 
 |-
 |11/07/2023
 |Fixed some issues with the HL calcs of fragments 
