@@ -9,6 +9,8 @@ To give you a flavor of the capabilities of the program you can try our [http://
 
 [[https://github.com/emartineznunez/AutoMeKin/blob/main/Web.png|center]]
 
+[https://twitter.com/AutoMeKin2021 Twitter]
+
 </div>
 
 == Developers team==
