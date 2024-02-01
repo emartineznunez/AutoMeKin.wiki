@@ -1,2 +1,2 @@
 * navigation
-** Introduction|Introduction
+** mainpage|Introduction
